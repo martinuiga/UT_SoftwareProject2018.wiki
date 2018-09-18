@@ -1,0 +1,16 @@
+1. As a user, I want the possibility to skip questions, so that I would not have to answer all the questions.
+2. As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge.
+3. As a user, I want the previous answers of an open text question to be visible right away, so that I could get inspiration for my own answer.
+4. As a user, I want the previous answers to a multiple choice or yes/no question to appear after I have given my own opinion, so that my answers wouldn’t be biased.
+5. As a user, I want to see other users’ answers for multiple choice or yes/no questions if I choose not to answer to the question, so that I could get new knowledge and ideas.
+6. As the client, I want to be able to modify the questions in the program, so that I could replace old questions with new ones.
+7. As the client, I want to be able to adjust the size of the questions set, so that I would not have to present same number of questions all the time.
+8. As the client, I want to be able to delete questions one by one, so that I would not have to delete the whole questions set if I only want to delete one question.
+9. As the client, I want to be able to create questions with different types of answering forms (yes/no, multiple choice, open text form), so that I could get the most relevant info from each answer.
+10. As the client, I want all given answers to be saved, so that I could analyze them later on.
+11. As the client, I want all the answers to be censored using a "gray list" to avoid profanities.
+12. As a user, I want the questions to appear on the screen one by one, so that I could concentrate on one question at a time.
+13. As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends.
+14. As the client, I want the users to be able to share their answers on social media, so that more people would become aware of the project.
+15. As the client, I also want to have a so-called portable version of the program, so that I could create a questionnaire with a specific theme and use it at certain events.
+16. As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can still share my opinion.
