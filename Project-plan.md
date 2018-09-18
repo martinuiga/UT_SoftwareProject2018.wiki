@@ -1,8 +1,11 @@
 # Roles
 
 Kadi Kukk - Developer, Team Leader
+
 Merit Eller - Developer,
+
 Ida Maria Osula - Developer,
+
 Karl-Martin Uiga - Developer, Integrator
 
 
