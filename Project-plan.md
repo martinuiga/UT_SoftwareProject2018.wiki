@@ -1,10 +1,10 @@
 # Roles
 
-Kadi Kukk - Developer, Team Leader
+Kadi Kukk - Developer, Team Leader, Validator
 
-Merit Eller - Developer,
+Merit Eller - Developer
 
-Ida Maria Osula - Developer,
+Ida Maria Osula - Developer, Tester
 
 Karl-Martin Uiga - Developer, Integrator
 
@@ -17,5 +17,13 @@ Communication with the client is done via Skype, e-mail and Google docs where al
 
 * We are using React to build an application that will use client's Wordpress (WP) as an backend. The database will be in WP, communcation between WP and the application is done via API's.
 
-* The solution was discussed with the client beforehand.
+* The solution was discussed with the client beforehand, requirements were sent by the client and it was agreed that they may change when the development requires it.
+
+* Customer accepts the solution when requirements for a basic solution are met (everything has to work like it was planned but it doesn't need to be fancy).
+
+* We consider a feature to be done and ready to be shown to the customer when it is adding value to the application (e.g you can add new questions to the application in our case). A DONE task for us is that if everything that was described under an issue is implemented, tested and documented (what was done).
+
+* We gather feedback by showing customer our solutions to different requirements.
+
+
 
