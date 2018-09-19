@@ -26,4 +26,15 @@ Communication with the client is done via Skype, e-mail and Google docs where al
 * We gather feedback by showing customer our solutions to different requirements.
 
 
+# Scope 
 
+
+## 1st iteration
+
+* 
+
+## 2nd iteration
+
+## 3rd iteration
+
+## 4th iteration
