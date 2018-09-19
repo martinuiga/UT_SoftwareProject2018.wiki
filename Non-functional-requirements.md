@@ -2,7 +2,8 @@
 * The application should not to crash while saving user's answers.
 * Next question should be shown in under 2 seconds.
 * The application should support different web browsers (Chrome v53.0+ and Firefox v48.0+).
-* Answers to the question should be saved in under 2 seconds.
+* Answer to the question should be saved in under 2 seconds.
+* Loading other users' answers should be done in under 5 seconds.
 * Adding question should be done in under 5 minutes.
 
 ### Usability:
