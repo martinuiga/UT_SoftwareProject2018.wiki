@@ -7,5 +7,6 @@
 
 ### Usability:
 * Users should be able to learn** the application in under 10 minutes.
+* There should be a loader on the page while data is being loaded into the application.
 
 ** User understands how to answer different types of questions (multiple answer, short text answer, etc), knows how to save the answers and how to look how other users have answered the same question. User understands how to move to the next question and how to share the questions with or without the answers in Facebook.
