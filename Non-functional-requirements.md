@@ -6,6 +6,9 @@
 * Loading other users' answers should be done in under 5 seconds.
 * Client should be able to add new question in under 5 minutes.
 
+### Scalability:
+* The application should scale 100% with desktop, tablet and mobile screen sizes.
+
 ### Usability:
 * Users should be able to learn** the application in under 10 minutes.
 * There should be a loader on the page while data is being loaded into the application.
