@@ -17,15 +17,25 @@ Communication within the team will be done via Slack and we will have weekly mee
 
 # Work process
 
-* We are using React to build an application that will use client's Wordpress (WP) as an backend. The database will be in WP, communcation between WP and the application is done via API's.
+* We are using React to build an application that will use client's Wordpress (WP) as an backend. The database will be in WP, communication between WP and the application is done via API's.
 
 * The solution was discussed with the client beforehand, requirements were sent by the client and it was agreed that they may change when the development requires it.
 
 * Customer accepts the solution when requirements for a basic solution are met (everything has to work like it was planned but it doesn't need to be fancy).
 
-* We consider a feature to be done and ready to be shown to the customer when it is adding value to the application (e.g you can add new questions to the application in our case). A DONE task for us is that if everything that was described under an issue is implemented, tested and documented (what was done).
+* Tasks get assigned by the writer of the task to the person who either has the most knowledge needed to implement the task or the tasks will be spreaded equally to the members. Tasks can be written by all members when they see a new function needs to be implemented.
 
-* We gather feedback by showing customer our solutions to different requirements.
+* Tests will not be written for every task implemented. Tests will be written for components that actually handle bigger logic or more complex functions. Tests will be written by the person who implemented the component.
+
+* Every new implementation needs to get its code reviewed. By that we are going to make a pull request for every task implemented and by own choice choose the person to review the code. Branch can be merged to master only after approval from the reviewer.
+
+* Code validation must be done by each team member individually after finishing a task.
+
+* We consider a feature to be done and ready to be shown to the customer when it is adding value to the application (e.g you can add new questions to the application in our case).
+
+* We gather feedback from the customer by them our solutions to different requirements. Then the solutions can be either improved by the wishes of the client or marked as fully implemented. 
+
+* A DONE task for us is that if everything that was described under an issue is implemented, tested and documented (what was done). Also this includes that the code must be reviewed by atleast one person and approved. 
 
 
 # Scope 
