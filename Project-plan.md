@@ -1,8 +1,8 @@
 # Roles
 
-Kadi Kukk - Developer, Team Leader, Validator
+Kadi Kukk - Developer, Team Leader, Contact person for the client
 
-Merit Eller - Developer
+Merit Eller - Developer, Validator
 
 Ida Maria Osula - Developer, Tester
 
