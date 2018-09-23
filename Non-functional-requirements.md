@@ -1,3 +1,5 @@
+Initial architectural choices are React.js + Redux (if needed).
+
 ### Performance:
 * The application should not crash while saving user's answers.
 * Next question should be shown in under 2 seconds.
