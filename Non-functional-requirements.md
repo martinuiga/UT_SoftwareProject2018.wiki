@@ -1,4 +1,4 @@
-Initial architectural choices are React.js + Redux (if needed).
+Initial architectural choices are React.js + Redux (if needed) integrated into wordpress.
 
 ### Performance:
 * The application should not crash while saving user's answers.
