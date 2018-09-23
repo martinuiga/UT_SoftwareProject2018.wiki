@@ -1,6 +1,7 @@
 1. As a user, I want the possibility to skip questions, so that I would not have to answer to all questions. ([UC-2](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
 2. As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can share my opinion again.
 3. As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge.
+
    3.1 As a user, I want the previous answers of an open text question to be visible right away, so that I could 
    get inspiration for my own answer.
 
@@ -15,6 +16,7 @@
 ***
 
 6. As the client, I want to be able to modify the questions in the program, so that I could replace old questions with new ones.
+
    6.1 As the client, I want to be able to adjust the size of the questions set, so that I would not have to 
    present same number of questions all the time.
 
