@@ -1,14 +1,14 @@
 ## UC-1 Answers are censored using a "gray list"
 
 ### Preconditions
-User is on questions form
+* User is on questions form
 
-User is answering question with open text form
+* User is answering question with open text form
 
-User has not yet written an answer
+* User has not yet written an answer
 
 ### Primary actor
-User
+* User
 
 ### Main scenario
 1. User reads the question
@@ -21,21 +21,21 @@ User
 8. If user still uses bad words then scenario continues from (3), otherwise answer will be saved.
 
 ### Alternative scenario(s)
-If user does not use words from the "gray list" then answer gets saved straight away.
+* If user does not use words from the "gray list" then answer gets saved straight away.
 
-If user leaves the page without saving then written answer will disappear.
+* If user leaves the page without saving then written answer will disappear.
 
-User skips the question without answering
+* User skips the question without answering
 
 ## UC-2 Questions can be skipped
 
 ### Preconditions
-User is on questions form
+* User is on questions form
 
-User has still 2 or more questions to be answered
+* User has still 2 or more questions to be answered
 
 ### Primary actor
-User
+* User
 
 ### Main scenario
 1. User reads the question
@@ -43,5 +43,5 @@ User
 3. User gets redirected to next question
 
 ### Alternative scenario(s)
-If user answers the question and presses Skip button then written answer will not be saved and user gets redirected to next question.
+* If user answers the question and presses Skip button then written answer will not be saved and user gets redirected to next question.
 
