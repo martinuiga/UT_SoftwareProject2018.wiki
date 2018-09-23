@@ -19,18 +19,18 @@ Füüsilisel kujul on terminirull juba olemas ning seda võetakse erinevatele ü
 * Küsimused ilmuvad lehele ühekaupa.
 * On eri liiki küsimused: valikvastus, avatud tekst.
   * Rulli täites saab näha ka teiste inimeste vastuseid.
-* * * Valikvastustega küsimustel alles peale oma vastuse andmist, et vältida mõjutamist.
-* * * Vabas vormis teksti puhul on eelnevad vastused kohe näha – inspiratsiooniks.
+    * Valikvastustega küsimustel alles peale oma vastuse andmist, et vältida mõjutamist.
+    * Vabas vormis teksti puhul on eelnevad vastused kohe näha – inspiratsiooniks.
 * Kõigile küsimustele ei pea vastama.
-* * Kui küsimuse vahele jätad, siis teiste vastuseid näeb ikka.
+  * Kui küsimuse vahele jätad, siis teiste vastuseid näeb ikka.
 * Sama inimene võib rulli täita ükskõik mitu korda. Teksti kujul vastuseid võib esitada rohkem kui ühe.
 * E-terminirulliga tuleb roppuste vältimiseks siduda „hall nimekiri” (lubas selle api saata)
-* * Nimekirjas on sõnad ja lühifraasid.
+  * Nimekirjas on sõnad ja lühifraasid.
 * Klient tahab e-terminirulli küsimusi aeg-ajalt ise vahetada.
-* * Küsimusi peab saama ükshaaval vahetada.
-* * Ei pea olema ilusat kasutajaliidest, oluline on, et neil oleks selge kasutusjuhend ees.
-* * * Nt tekstifailist sisselugemine? Kindlaksmääratud süntaksiga, mis juhendis kirjas.
+  * Küsimusi peab saama ükshaaval vahetada.
+  * Ei pea olema ilusat kasutajaliidest, oluline on, et neil oleks selge kasutusjuhend ees.
+    * Nt tekstifailist sisselugemine? Kindlaksmääratud süntaksiga, mis juhendis kirjas.
 * Nädala jooksul saadab nö step-by-step kirjelduse, kuidas e-terminirulli kasutamine ideaalis välja peaks nägema.
-* * Teeb google docsi ja jagab meiega.
+  * Teeb google docsi ja jagab meiega.
 * Klient on avatud meiepoolsetele ideedele ja nõus vajadusel kokku saama. Skype Kadri Vare.
 
