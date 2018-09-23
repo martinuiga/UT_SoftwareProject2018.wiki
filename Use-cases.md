@@ -16,10 +16,14 @@ User
 5. User gets informed about the usage of bad words
 6. User's answer will not be saved
 7. User has the opportunity to modify previous answer
-8. If user still uses bad words then scenario continues from 3. otherwise answer will be saved.
+8. If user still uses bad words then scenario continues from (3), otherwise answer will be saved.
 
 ### Alternative scenario(s)
 If user does not use words from the "gray list" then answer gets saved straight away.
+
+If user leaves the page without saving then written answer will disappear.
+
+User skips the question without answering
 
 ## UC-2
 
