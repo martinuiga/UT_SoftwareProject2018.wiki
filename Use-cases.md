@@ -43,5 +43,5 @@ User
 3. User gets redirected to next question
 
 ### Alternative scenario(s)
-If user answers the question and presses Skip button then written answer will not be saved and user gets redirected to next questions.
+If user answers the question and presses Skip button then written answer will not be saved and user gets redirected to next question.
 
