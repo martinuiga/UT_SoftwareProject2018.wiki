@@ -9,8 +9,8 @@ User is answering question with open text form
 User
 
 ### Main scenario
-1. User reads the question and writes the answer in a text box
-2. User uses one or more words from the "gray list"
+1. User reads the question
+2. User writes the answer to a text box using one or more words from the "gray list"
 3. User presses Save button
 4. Answer gets checked based on the "gray list"
 5. User gets informed about the usage of bad words
