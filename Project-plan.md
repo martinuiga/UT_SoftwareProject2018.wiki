@@ -40,13 +40,4 @@ Communication within the team will be done via Slack and we will have weekly mee
 
 # Scope 
 
-
-## 1st iteration
-
-* 
-
-## 2nd iteration
-
-## 3rd iteration
-
-## 4th iteration
+Tasks with time estimations, assignees and descriptions are listed in the Issues section of the repository.
