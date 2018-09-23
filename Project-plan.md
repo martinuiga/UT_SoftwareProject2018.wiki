@@ -2,7 +2,7 @@
 
 Kadi Kukk - Developer, Team Leader, Contact person for the client
 
-Merit Eller - Developer, Validator
+Merit Eller - Developer, Validator, Tester
 
 Ida Maria Osula - Developer, Tester
 
