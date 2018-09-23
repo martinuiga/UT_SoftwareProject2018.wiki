@@ -18,7 +18,7 @@ Füüsilisel kujul on terminirull juba olemas ning seda võetakse erinevatele ü
 
 * Küsimused ilmuvad lehele ühekaupa.
 * On eri liiki küsimused: valikvastus, avatud tekst.
-* * Rulli täites saab näha ka teiste inimeste vastuseid.
+  * Rulli täites saab näha ka teiste inimeste vastuseid.
 * * * Valikvastustega küsimustel alles peale oma vastuse andmist, et vältida mõjutamist.
 * * * Vabas vormis teksti puhul on eelnevad vastused kohe näha – inspiratsiooniks.
 * Kõigile küsimustele ei pea vastama.
