@@ -2,6 +2,7 @@
 
 ### Preconditions
 User is on questions form
+
 User is answering question with open text form
 
 ### Primary actor
