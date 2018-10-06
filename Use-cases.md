@@ -1,4 +1,22 @@
-## UC-1 Answers are censored using a "gray list"
+## UC-1 Questions can be skipped
+
+### Preconditions
+* User is on questions form
+
+* User has still 2 or more questions to be answered
+
+### Primary actor
+* User
+
+### Main scenario
+1. User reads the question
+2. User does not write an answer and presses Skip button
+3. User gets redirected to next question
+
+### Alternative scenario(s)
+* If user answers the question and presses Skip button then written answer will not be saved and user gets redirected to next question.
+
+## UC-8 Answers are censored using a "gray list"
 
 ### Preconditions
 * User is on questions form
@@ -26,22 +44,3 @@
 * If user leaves the page without saving then written answer will disappear.
 
 * User skips the question without answering
-
-## UC-2 Questions can be skipped
-
-### Preconditions
-* User is on questions form
-
-* User has still 2 or more questions to be answered
-
-### Primary actor
-* User
-
-### Main scenario
-1. User reads the question
-2. User does not write an answer and presses Skip button
-3. User gets redirected to next question
-
-### Alternative scenario(s)
-* If user answers the question and presses Skip button then written answer will not be saved and user gets redirected to next question.
-
