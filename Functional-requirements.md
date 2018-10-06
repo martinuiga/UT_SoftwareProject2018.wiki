@@ -1,4 +1,4 @@
-1. As a user, I want the possibility to skip questions, so that I would not have to answer to all questions. ([UC-2](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
+1. As a user, I want the possibility to skip questions, so that I would not have to answer to all questions. ([UC-1](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
 2. As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can share my opinion again.
 3. As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge.
 
@@ -26,6 +26,6 @@
    6.3 As the client, I want to be able to create questions with different types of answering forms (yes/no, 
    multiple choice, open text form), so that I could get the most relevant info from each answer.
 10. As the client, I want all given answers to be saved, so that I could analyze them later on.
-11. As the client, I want all the answers to be censored using a "gray list" to avoid profanities. ([UC-1](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
+11. As the client, I want all the answers to be censored using a "gray list" to avoid profanities. ([UC-11](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
 12. As the client, I want the users to be able to share their answers on social media, so that more people would become aware of the project.
 13. As the client, I also want to have a so-called portable version of the program, so that I could create a questionnaire with a specific theme and use it at certain events.
