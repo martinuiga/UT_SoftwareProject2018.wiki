@@ -4,6 +4,8 @@ We are building an application for the 100th birthday of Estonia in order to mak
 
 ### Application @ [https://e-terminoloogia.herokuapp.com/](https://e-terminoloogia.herokuapp.com/)
 
+### CircleCI @ [https://circleci.com/gh/martinuiga/UT_SoftwareProject2018](https://circleci.com/gh/martinuiga/UT_SoftwareProject2018)
+
 ### [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2018_fall/uploads/Main/2018Terminitoo.pdf)
 
 **Project members:**
