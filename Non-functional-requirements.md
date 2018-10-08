@@ -11,6 +11,8 @@ Initial architectural choices are React.js + Redux (if needed) integrated into w
 * The application should scale with following desktop and mobile screen sizes:
   * 1440x900px
   * 1920x1080px
+  * Iphone 6/7/8 (375x667px)
+
 
 ### Usability:
 * Client should be able to add new question in under 5 minutes**.
