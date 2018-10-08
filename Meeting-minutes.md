@@ -34,3 +34,16 @@ Füüsilisel kujul on terminirull juba olemas ning seda võetakse erinevatele ü
   * Teeb google docsi ja jagab meiega.
 * Klient on avatud meiepoolsetele ideedele ja nõus vajadusel kokku saama. Skype Kadri Vare.
 
+# Meeting with client on 08.10
+
+* Näitasime kliendile, kust tema saab küsimusi lisada. Tundus okei, eelmine kord jäigi see küsimärgi alla.
+* Klient lubab mõelda algusesse tutvustusteksti ja lõppu tänukirja.
+* Tekstivastusega küsimuse puhul kuvada välja 4? vastust ja neid valida välja randomiga.
+  * Võib-olla kui ajamahtu jagub, siis teha nupp, et kuva kõik vastused.
+* Kas teha tekstivastusele tähemärkide piiramine? Umbkaudu 150 tähemärki.
+* Turvalisuse koha pealt tuleb vaadata, et tekstikastis ei saaks SQL päringuid teha.
+* Sotsiaalmeedias jagab kasutaja ainult küsimust ilma oma vastuseta.
+* Valik ja ühe valiku vastuse korral on sobilik, et eelnevad vastused kuvatakse statistikana.
+* Kui kasutaja jätab vastamise vahele, siis jäta vahele nupu taga on loogika, et näeb siiski vastuseid ja siis tekib uus nupp, et mine järgmise küsimuse juurde.
+* Kujunduse koha pealt klient tahab, et 'tilu-lilu' oleks vähe ja pigem oleks stiil selline tagasihoidlik ja klassikaline.
+* Kliendi lehele tuleb meie rakendus avalehele silmapaistva 'lingina'. Peale klõpsates viib lehele, kus saab küsimustele vastata.
