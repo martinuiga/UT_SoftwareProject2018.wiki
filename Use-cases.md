@@ -1,5 +1,8 @@
 ## UC-1 Questions can be skipped
 
+### Related requirements
+* 1
+
 ### Preconditions
 * User is on questions form
 
@@ -8,15 +11,25 @@
 ### Primary actor
 * User
 
+### Actor's goal
+* Leave the current question unanswered and move on to the next one without losing the possibility to see previous answers and share the question on social media.
+
 ### Main scenario
 1. User reads the question
 2. User does not write an answer and presses Skip button
-3. User gets redirected to next question
 
 ### Alternative scenario(s)
-* If user answers the question and presses Skip button then written answer will not be saved and user gets redirected to next question.
+* If user answers the question and presses Skip button then written answer will not be saved and user will be able to share the question on social media. In case of a multiple or single select answer, the user will also see the statistics for previous answers to that question.
+
+### Postconditions
+* In case of a multiple select or single select answer, the user will be shown the statistics for previous answers to that question.
+* The user will have the chance to share the question on social media.
+
 
 ## UC-8 Answers are censored using a "gray list"
+
+### Related requirements
+* 8
 
 ### Preconditions
 * User is on questions form
@@ -27,6 +40,9 @@
 
 ### Primary actor
 * User
+
+### Actor's goal
+*
 
 ### Main scenario
 1. User reads the question
@@ -44,3 +60,6 @@
 * If user leaves the page without saving then written answer will disappear.
 
 * User skips the question without answering
+
+### Postconditions
+*
