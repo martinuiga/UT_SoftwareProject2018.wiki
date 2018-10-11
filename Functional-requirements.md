@@ -1,6 +1,6 @@
 1. As a user, I want the possibility to skip questions, so that I would not have to answer to all questions. ([UC-1](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
-2. As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can share my opinion again.
-3. As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge.
+2. As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can share my opinion again. ([UC-2](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
+3. As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge. ([UC-3](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
 
    3.1 As a user, I want the previous answers of an open text question to be visible right away, so that I could 
    get inspiration for my own answer.
@@ -10,8 +10,8 @@
 
    3.3 As a user, I want to see other users’ answers for multiple choice or yes/no questions if I choose not to 
    answer to the question, so that I could get new knowledge and ideas.
-4. As a user, I want the questions to appear on the screen one by one, so that I could concentrate on one question at a time.
-5. As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends.
+4. As a user, I want the questions to appear on the screen one by one, so that I could concentrate on one question at a time. ([UC-4](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
+5. As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends. ([UC-5](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases))
 
 ***
 
