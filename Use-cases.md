@@ -26,6 +26,111 @@
 * The user will have the chance to share the question on social media.
 
 
+## UC-2 Question set can be answered multiple times
+
+### Related requirements
+* 2
+
+### Preconditions
+* User has completed answering the questions and is currently on the last page.
+
+### Primary actor
+* User
+
+### Actor's goal
+* Answer all or some of the questions from the same question set again.
+
+### Main scenario
+1. User clicks the "Answer again" button.
+
+### Alternative scenario(s)
+* If the user changes his mind about answering the questions again, the user will close the question set.
+
+### Postconditions
+* The user gets redirected to the welcome page of the quiestion set and can answer the questions again.
+
+
+## UC-3 Previous answers are shown for each question
+
+### Related requirements
+* 3
+
+### Preconditions
+* User is on the questions form
+* User has been presented with a new question.
+
+### Primary actor
+* User
+
+### Actor's goal
+* See the answers that other people have previously given to that question.
+
+### Main scenario
+1. User reads the question
+2.1 In case of a multiple or single select question, the user looks at the bottom of the page (scrolls if necessary).
+2.2 In case of an open text answer type question, the user clicks either "Save your answer" or "Skip" button.
+
+### Alternative scenario(s)
+* The user clicks "Save your answer" or "Skip" and "Continue" buttons without reading the previous answers or the statistics.
+
+### Postconditions
+* The user sees the statistics for previous answer in case on multiple or single select questions.
+* The user sees four randomly selected previous answers in case of an open text type question.
+
+
+## UC-4 Questions appear on the screen one by one
+
+### Related requirements
+* 4
+
+### Preconditions
+* User has opened the questions form
+* User has at least one more question to answer
+
+### Primary actor
+* User
+
+### Actor's goal
+* Read (and answer) questions one by one so that other questions would not distract him/her.
+
+### Main scenario
+1.1 If user is on the welcome page, he will click the "Start answering" button.
+1.2 If user is already viewing a question, he will click the "Save" or "Skip" and "Continue" buttons.
+
+### Alternative scenario(s)
+* If user has reached the end of the question set, then the ending page will be displayed, instead of a new question.
+
+### Postconditions
+* The previous question (or the welcome page) will disappear and the user will be redirected to a new question.
+
+
+## UC-5 Questions can be shared on social media.
+
+### Related requirements
+* 5
+
+### Preconditions
+* User is on questions form
+* User has clicked either "Save your answer" or "Skip" button.
+
+### Primary actor
+* User
+
+### Actor's goal
+* Share a certain question on social media without his or her own answer.
+
+### Main scenario
+1. User clicks the share on social media button.
+2. 
+
+### Alternative scenario(s)
+* If the user does not want to share the question, he will click "Continue" and move on to the next question of finish answering the question set.
+
+### Postconditions
+* The question has been shared on social media.
+* The user can click "Continue" and move on to the next question.
+
+
 ## UC-8 Answers are censored using a "gray list"
 
 ### Related requirements
