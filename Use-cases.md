@@ -26,6 +26,7 @@
 * The user will have the chance to share the question on social media.
 
 
+
 ## UC-2 Question set can be answered multiple times
 
 ### Related requirements
@@ -48,6 +49,7 @@
 
 ### Postconditions
 * The user gets redirected to the welcome page of the quiestion set and can answer the questions again.
+
 
 
 ## UC-3 Previous answers are shown for each question
