@@ -25,6 +25,10 @@
 * The user will have the chance to share the question on social media
 * The user can move on to the next question
 
+### Corresponding prototype images
+[Single/multiple select: #2, #3](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) <br>
+[Text answer: #4, #5](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype)
+
 
 ## UC-2 Question set can be answered multiple times
 
