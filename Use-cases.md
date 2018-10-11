@@ -25,10 +25,11 @@
 * The user will have the chance to share the question on social media
 * The user can move on to the next question
 
-### Corresponding prototype images
-[Single/multiple select: #2, #3](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) <br>
-[Text answer: #4, #5](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype)
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Single/multiple select: images #2, #3
+* Text answer: images #4, #5
 
+<br>
 
 ## UC-2 Question set can be answered multiple times
 
@@ -53,7 +54,10 @@
 ### Postconditions
 * The user gets redirected to the welcome page of the quiestion set and can answer the questions again.
 
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Image #8
 
+<br>
 
 ## UC-3 Previous answers are shown for each question
 
@@ -82,6 +86,11 @@
 * The user sees the statistics for previous answer in case on multiple or single select questions.
 * The user sees four randomly selected previous answers in case of an open text type question.
 
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Single/multiple select: image #2
+* Text answer: images #4, #5
+
+<br>
 
 ## UC-4 Questions appear on the screen one by one
 
@@ -108,6 +117,10 @@
 ### Postconditions
 * The previous question (or the welcome page) will disappear and the user will be redirected to a new question.
 
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Images #1, #2
+
+<br>
 
 ## UC-5 Questions can be shared on social media.
 
@@ -135,6 +148,11 @@
 * The question has been shared on social media.
 * The user can click "Continue" and move on to the next question.
 
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Single/multiple select: image #3
+* Text answer: image #5
+
+<br>
 
 ## UC-8 Answers are censored using a "gray list"
 
@@ -170,3 +188,6 @@
 ### Postconditions
 * The answer containing inappropriate language will not be saved
 * The user can try to answer again or skip the question.
+
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Images #6, #7
