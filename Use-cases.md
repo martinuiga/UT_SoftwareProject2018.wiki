@@ -5,7 +5,6 @@
 
 ### Preconditions
 * User is on questions form
-
 * User has still 2 or more questions to be answered
 
 ### Primary actor
@@ -22,9 +21,9 @@
 * If user answers the question and presses Skip button then written answer will not be saved and user will be able to share the question on social media. In case of a multiple or single select answer, the user will also see the statistics for previous answers to that question.
 
 ### Postconditions
-* In case of a multiple select or single select answer, the user will be shown the statistics for previous answers to that question.
-* The user will have the chance to share the question on social media.
-
+* In case of a multiple select or single select answer, the user will be shown the statistics for previous answers to that question
+* The user will have the chance to share the question on social media
+* The user can move on to the next question
 
 
 ## UC-2 Question set can be answered multiple times
@@ -140,16 +139,14 @@
 
 ### Preconditions
 * User is on questions form
-
 * User is answering question with open text form
-
 * User has not yet written an answer
 
 ### Primary actor
 * User
 
 ### Actor's goal
-*
+* Save an answer that contains profanities.
 
 ### Main scenario
 1. User reads the question
@@ -163,10 +160,9 @@
 
 ### Alternative scenario(s)
 * If user does not use words from the "gray list" then answer gets saved straight away.
-
 * If user leaves the page without saving then written answer will disappear.
-
 * User skips the question without answering
 
 ### Postconditions
-*
+* The answer containing inappropriate language will not be saved
+* The user can try to answer again or skip the question.
