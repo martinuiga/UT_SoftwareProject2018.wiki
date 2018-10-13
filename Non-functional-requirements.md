@@ -18,7 +18,6 @@ Initial architectural choices are React.js + Redux (if needed) integrated into w
 * Client should be able to add new question in under 5 minutes**.
 * Users should be able to learn*** the application in under 10 minutes.
 * There should be a loader on the page while data is being loaded into the application.
-* Application should show confirmation window when user tries to leave the page without saving done actions.
 
 ** Client already knows what the question and if needed possible answer choices will be. Client chooses the answers' type, inserts question and if needed possible answer choices and saves the new question.
 
