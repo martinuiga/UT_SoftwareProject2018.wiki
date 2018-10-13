@@ -1,6 +1,6 @@
 # 2. iteration
 
-## Supporter features of the system
+## Supported features of the system
 * Shows question text
 * Shows answer options in case of a single select answer question
 * Shows answer options in case of a multiple select answer question
