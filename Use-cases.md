@@ -88,11 +88,12 @@
 
    3.1 In case of an open text answer type question, the user looks at the bottom of the page (scrolls if 
    necessary).
+
    3.2 In case of a multiple or single select question, the user clicks either "Salvesta" or "Jäta vahele ja vaata 
    vastuseid" button.
 
 ### Alternative scenario(s)
--
+None
 
 ### Postconditions
    3.1 The user sees four randomly selected previous answers in case of an open text type question.
