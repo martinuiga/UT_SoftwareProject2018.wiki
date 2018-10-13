@@ -1,4 +1,4 @@
-1. As a user, I want the possibility to skip questions, so that I would not have to answer to all questions. ([https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-1-questions-can-be-skipped))
+1. As a user, I want the possibility to skip questions, so that I would not have to answer to all questions. ([UC-1](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-1-questions-can-be-skipped))
 2. As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can share my opinion again. ([UC-2](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-2-question-set-can-be-answered-multiple-times))
 3. As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge. ([UC-3](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-3-previous-answers-are-shown-for-each-question))
 
