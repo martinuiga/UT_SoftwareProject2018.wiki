@@ -15,7 +15,7 @@
 
 ***
 
-6. As the client, I want to be able to modify the questions in the program, so that I could replace old questions with new ones.
+6. As the client, I want to be able to modify the questions in the program, so that I could replace old questions with new ones.([UC-6](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-6-questions-can-be-added-edited-and-deleted))
 
    6.1 As the client, I want to be able to adjust the size of the questions set, so that I would not have to 
    present same number of questions all the time.
