@@ -197,6 +197,7 @@ FR9: As the client, I want the users to be able to share questions on social med
 <br>
 
 ## UC-6 Questions can be added, edited and deleted.
+***
 
 ### Related requirements
 FR6: As the client, I want to be able to modify the questions in the program, so that I could replace old questions with new ones.
@@ -206,7 +207,6 @@ FR6: As the client, I want to be able to modify the questions in the program, so
 
    6.3 As the client, I want to be able to create questions with different types of answering forms (yes/no, multiple choice, open text form), so that I could get the most relevant info from each answer.
 
-***
 
 ### Preconditions
 * User is logged in to the Wordpress admin panel.
@@ -250,11 +250,11 @@ FR6: As the client, I want to be able to modify the questions in the program, so
 <br>
 
 ## UC-7 Answers can be saved
+***
 
 ### Related requirements
 FR7: As the client, I want all given answers to be saved, so that I could analyze them later on.
 
-***
 
 ### Preconditions
 * User is logged in to the Wordpress admin panel.
