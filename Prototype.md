@@ -21,3 +21,6 @@
 
 ### #8. End page
 ![End page](https://i.imgur.com/2VbCKTk.png)
+
+### #9. Questions tab in admin panel
+![Questions tab](https://i.imgur.com/ViRNpVM.png)
