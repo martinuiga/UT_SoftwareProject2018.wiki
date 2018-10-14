@@ -2,7 +2,8 @@ Deadline 15. october 2018
 
 **Application functionality**
 
-Functionality covered: the logic of showing questions with correct answering options. Rendering correct answering options is tested and works. This functionality is bug-free.
+Functionality covered: the logic of showing questions one by one with correct answering options. Rendering correct answering options is tested and works. This functionality is bug-free.
+Covers: [UC-4 Questions appear on the screen one by one](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases)
 
 **Continuous Integration (CI)**
 
