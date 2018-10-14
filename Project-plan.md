@@ -8,9 +8,11 @@ Ida Maria Orula - Developer, Tester
 
 Karl-Martin Uiga - Developer, Integrator
 
-_Validator checks that the code written is done following the principles of clean code and sustainability._
+_Validator checks that the code written is done following the principles of clean code and sustainability (checks the validity or syntactical correctness)._
 
 _Integrator is in charge of connecting the React app with Wordpress database and making the data movement between those two possible._
+
+_Tester checks that the application meets the requirements that guided its design and development, performs its functions within an acceptable time, responds correctly to all kinds of inputs._
 
 # Communication
 
