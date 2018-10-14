@@ -8,3 +8,6 @@ Functionality covered: the logic of showing questions with correct answering opt
 
 Set up in CircleCI @[https://circleci.com/gh/martinuiga/UT_SoftwareProject2018](https://circleci.com/gh/martinuiga/UT_SoftwareProject2018)
 
+**Detailed requirements**
+
+[Link to Use Cases](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases)
