@@ -16,7 +16,6 @@
 * [Create component for open text answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/11)
 * [Create component for multiple answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/12)
 * [Create separate component for single select answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/13)
-* [AnswerOptions renders one answer component](https://github.com/martinuiga/UT_SoftwareProject2018/issues/14)
 * [Upgrade material-ui to version 3.1.2](https://github.com/martinuiga/UT_SoftwareProject2018/issues/26)
 * [Improve main layout of QuestionForm](https://github.com/martinuiga/UT_SoftwareProject2018/issues/27)
 * [QuestionForm renders correct component based on question type](https://github.com/martinuiga/UT_SoftwareProject2018/issues/29)
