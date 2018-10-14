@@ -10,4 +10,24 @@
 * User can write answer into the text box in case of a short text answer question
 * Pressing 'Järgmine' button shows next question
 
-## Bugs to be fixed
+## List of issues implemented
+* [Set up CI environment](https://github.com/martinuiga/UT_SoftwareProject2018/issues/3)
+* [Fetch data from WP api](https://github.com/martinuiga/UT_SoftwareProject2018/issues/2)
+* [Create component for open text answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/11)
+* [Create component for multiple answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/12)
+* [Create separate component for single select answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/13)
+* [AnswerOptions renders one answer component](https://github.com/martinuiga/UT_SoftwareProject2018/issues/14)
+* [Upgrade material-ui to version 3.1.2](https://github.com/martinuiga/UT_SoftwareProject2018/issues/26)
+* [Improve main layout of QuestionForm](https://github.com/martinuiga/UT_SoftwareProject2018/issues/27)
+* [QuestionForm renders correct component based on question type](https://github.com/martinuiga/UT_SoftwareProject2018/issues/29)
+* [Data fetched from API structured into a variable](https://github.com/martinuiga/UT_SoftwareProject2018/issues/32)
+* [Small fixes to customize project](https://github.com/martinuiga/UT_SoftwareProject2018/issues/33)
+* [Include Ramda.js in project](https://github.com/martinuiga/UT_SoftwareProject2018/issues/35)
+* [Limit short text answer length](https://github.com/martinuiga/UT_SoftwareProject2018/issues/49)
+* [Implement next question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/23)
+
+## List of problems/bugs detected and half implemented issues
+No bugs or problems have been yet detected. No issue has been left half implemented.
+
+## Bugs/problems fixed from previous iteration
+As there were no bugs or problems detected in previous iteration, then no related fixes have been done.
