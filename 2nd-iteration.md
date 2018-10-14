@@ -22,4 +22,8 @@ Also these are referred in corresponding Use cases.
 
 **Scope**
 
-All foreseen Issues have been noted in the repository's [Issues](https://github.com/martinuiga/UT_SoftwareProject2018/issues) .
+All foreseen tasks have been noted in the repository's Issues.
+
+[3rd iteration](https://github.com/martinuiga/UT_SoftwareProject2018/issues?q=is%3Aopen+is%3Aissue+milestone%3A%223rd+iteration%22)
+
+[4th iteration](https://github.com/martinuiga/UT_SoftwareProject2018/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22)
