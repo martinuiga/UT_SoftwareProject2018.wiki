@@ -196,6 +196,59 @@ FR9: As the client, I want the users to be able to share questions on social med
 
 <br>
 
+## UC-6 Questions can be changeable
+
+### Related requirements
+FR6: As the client, I want to be able to modify the questions in the program, so that I could replace old questions with new ones.
+   FR 6.1 As the client, I want to be able to adjust the size of the questions set, so that I would not have to present same number of questions all the time.
+
+   6.2 As the client, I want to be able to delete questions one by one, so that I would not have to delete the whole questions set if I only want to delete one question.
+
+   6.3 As the client, I want to be able to create questions with different types of answering forms (yes/no, multiple choice, open text form), so that I could get the most relevant info from each answer.
+
+***
+
+### Preconditions
+* User is logged in to the Wordpress admin panel.
+* User is under the 'Questions' tab at the admin panel.
+
+### Primary actor
+* User
+
+### Actor's goal
+* Add/Change/Delete a certain question. 
+
+### Main scenarios
+
+**Add**
+1. User clicks to add a new question.
+2. User fills the form and submits the question.
+
+**Change**
+1. User clicks to edit a question.
+2. User changes the fields and clicks to update.
+
+**Delete**
+1. User clicks to delete the question.
+2. User clicks OK on the double-check of deleting the question.
+
+### Alternative scenario(s)
+* If the user doesn't want to add the question then they will press 'Discard' at the question form page.
+* If the user doesn't want to delete the question then they will discard the deletion at the double-checking part.
+* If the user doesn't want to change the question then they will press discard button at the changing part of the question.
+
+### Postconditions
+* Questions are updated.
+* New questions are displayed on the page / deleted ones will dissapear / changed ones will be changed.
+
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Questions addition/edit/delete: image #9
+
+### Related issues:
+* [Question creation configuartion](https://github.com/martinuiga/UT_SoftwareProject2018/issues/7)
+
+<br>
+
 ## UC-8 Answers are censored using a "gray list"
 
 ### Related requirements
