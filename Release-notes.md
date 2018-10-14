@@ -1,4 +1,4 @@
-# 2. iteration
+# 2nd iteration
 
 ## Supported features of the system
 * System shows question text
