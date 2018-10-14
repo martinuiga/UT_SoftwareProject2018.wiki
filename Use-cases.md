@@ -29,6 +29,9 @@ FR1: As a user, I want the possibility to skip questions, so that I would not ha
 * Single/multiple select: images #2, #3
 * Text answer: images #4, #5
 
+### Related issues:
+* 
+
 <br>
 
 ## UC-2 Question set can be answered multiple times
@@ -56,6 +59,9 @@ FR2: As a user, I want the possibility to fill the questions set multiple times,
 
 ### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
 * Image #8
+
+### Related issues:
+*
 
 <br>
 
@@ -105,6 +111,9 @@ None
 * Single/multiple select: image #2
 * Text answer: images #4, #5
 
+### Related issues:
+*
+
 <br>
 
 ## UC-4 Questions appear on the screen one by one
@@ -134,6 +143,9 @@ FR4: As a user, I want the questions to appear on the screen one by one, so that
 
 ### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
 * Images #1, #2
+
+### Related issues:
+*
 
 <br>
 
@@ -166,6 +178,9 @@ FR5: As a user, I want to be able to share my answers on social media, so that I
 ### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
 * Single/multiple select: image #3
 * Text answer: image #5
+
+### Related issues:
+*
 
 <br>
 
@@ -206,3 +221,6 @@ FR8: As the client, I want all the answers to be censored using a "gray list" to
 
 ### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
 * Images #6, #7
+
+### Related issues:
+*
