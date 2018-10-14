@@ -11,3 +11,8 @@ Set up in CircleCI @[https://circleci.com/gh/martinuiga/UT_SoftwareProject2018](
 **Detailed requirements**
 
 [Link to Use Cases](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases)
+
+**UI wireframes/mockups**
+
+All mockups visible under [Prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype).
+Also these are referred in corresponding Use cases.
