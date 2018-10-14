@@ -231,4 +231,4 @@ FR8: As the client, I want all the answers to be censored using a "gray list" to
 * Images #6, #7
 
 ### Related issues:
-*
+* [Open text box answer nees to be censored using the gray list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/54)
