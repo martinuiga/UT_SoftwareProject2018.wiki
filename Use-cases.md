@@ -188,7 +188,7 @@ FR5: As a user, I want to be able to share my answers on social media, so that I
 * Text answer: image #5
 
 ### Related issues:
-* 
+* [Implement share question on social media button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/21)
 
 <br>
 
