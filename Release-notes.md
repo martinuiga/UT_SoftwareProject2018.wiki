@@ -1,6 +1,7 @@
 # 2nd iteration
 
 ## Supported features of the system
+* Questions are presented one by one
 * System shows question text
 * System shows answer options in case of a single select answer question
 * System shows answer options in case of a multiple select answer question
