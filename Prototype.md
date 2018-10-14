@@ -24,3 +24,6 @@
 
 ### #9. Questions tab in admin panel
 ![Questions tab](https://i.imgur.com/ViRNpVM.png)
+
+### #10. Save answers tab
+![Save answers](https://i.imgur.com/SInF0ov.png)
