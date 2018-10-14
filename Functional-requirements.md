@@ -11,7 +11,7 @@
    3.3 As a user, I want to see other users’ answers for multiple choice or yes/no questions if I choose not to 
    answer to the question, so that I could get new knowledge and ideas.
 4. As a user, I want the questions to appear on the screen one by one, so that I could concentrate on one question at a time. ([UC-4](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-4-questions-appear-on-the-screen-one-by-one))
-5. As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends. ([UC-5](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-5-questions-can-be-shared-on-social-media))
+5. As a user, I want to be able to share the questions on social media, so that I could discuss them with my friends. ([UC-5](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-5-questions-can-be-shared-on-social-media))
 
 ***
 
