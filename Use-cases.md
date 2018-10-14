@@ -64,13 +64,13 @@
 ### Related requirements
 * As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge
 
-** As a user, I want the previous answers of an open text question to be visible right away, so that I could 
+  * As a user, I want the previous answers of an open text question to be visible right away, so that I could 
    get inspiration for my own answer.
 
-** As a user, I want the previous answers to a multiple choice or single choice question to appear after I 
+  * As a user, I want the previous answers to a multiple choice or single choice question to appear after I 
    have given my own opinion, so that my answers wouldn’t be biased.
 
-** As a user, I want to see other users’ answers if I choose not to answer to the question, so that I could 
+  * As a user, I want to see other users’ answers if I choose not to answer to the question, so that I could 
    get new knowledge and ideas.
 
 ### Preconditions
