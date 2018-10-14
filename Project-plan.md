@@ -44,3 +44,9 @@ Communication within the team will be done via Slack and we will have weekly mee
 # Scope 
 
 Tasks with time estimations, assignees and descriptions are listed in the Issues section of the repository.
+
+[2nd iteration issues](https://github.com/martinuiga/UT_SoftwareProject2018/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222nd+iteration%22)
+
+[3rd iteration issues](https://github.com/martinuiga/UT_SoftwareProject2018/issues?q=is%3Aopen+is%3Aissue+milestone%3A%223rd+iteration%22)
+
+[4th iteration issues](https://github.com/martinuiga/UT_SoftwareProject2018/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22)
