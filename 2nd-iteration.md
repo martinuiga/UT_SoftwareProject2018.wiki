@@ -1,2 +1,5 @@
 Deadline 15. october 2018
 
+**Application functionality**
+Functionality covered: the logic of showing questions with correct answering options. Rendering correct answering options is tested and works. This functionality is bug-free.
+
