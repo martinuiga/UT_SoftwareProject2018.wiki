@@ -161,10 +161,11 @@ FR4: As a user, I want the questions to appear on the screen one by one, so that
 
 <br>
 
-## UC-5 Questions can be shared on social media.
+## UC-5/9 Questions can be shared on social media.
 
 ### Related requirements
 FR5: As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends
+FR9: As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project.
 
 ### Preconditions
 * User is on questions form
@@ -178,7 +179,6 @@ FR5: As a user, I want to be able to share my answers on social media, so that I
 
 ### Main scenario
 1. User clicks the share on social media button.
-2. 
 
 ### Alternative scenario(s)
 * If the user does not want to share the question, he will click "Continue" and move on to the next question of finish answering the question set.
