@@ -15,3 +15,4 @@ We are building an application for the 100th birthday of Estonia in order to mak
 * Ida Maria Orula
 
 ### [1st iteration](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/1st-iteration)
+### [2nd iteration](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/2nd-iteration)
