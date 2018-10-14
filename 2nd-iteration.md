@@ -15,7 +15,9 @@ Set up in CircleCI @[https://circleci.com/gh/martinuiga/UT_SoftwareProject2018](
 **UI wireframes/mockups**
 
 All mockups visible under [Prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype).
+
 Also these are referred in corresponding Use cases.
 
 **Scope**
+
 All foreseen Issues have been noted in the repository's [Issues](https://github.com/martinuiga/UT_SoftwareProject2018/issues) .
