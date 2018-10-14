@@ -1,7 +1,7 @@
 ## UC-1 Questions can be skipped
 
 ### Related requirements
-1. As a user, I want the possibility to skip questions, so that I would not have to answer to all questions
+FR1: As a user, I want the possibility to skip questions, so that I would not have to answer to all questions
 
 ### Preconditions
 * User is on questions form
@@ -34,7 +34,7 @@
 ## UC-2 Question set can be answered multiple times
 
 ### Related requirements
-2. As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can share my opinion again
+FR2: As a user, I want the possibility to fill the questions set multiple times, so that when I get new ideas then I can share my opinion again
 
 ### Preconditions
 * User has completed answering the questions and is currently on the last page.
@@ -62,15 +62,15 @@
 ## UC-3 Previous answers are shown for each question
 
 ### Related requirements
-3. As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge
+FR3: As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge
 
-  3.1 As a user, I want the previous answers of an open text question to be visible right away, so that I could 
+  FR3.1: As a user, I want the previous answers of an open text question to be visible right away, so that I could 
    get inspiration for my own answer.
 
-  3.2 As a user, I want the previous answers to a multiple choice or single choice question to appear after I 
+  FR3.2: As a user, I want the previous answers to a multiple choice or single choice question to appear after I 
    have given my own opinion, so that my answers wouldn’t be biased.
 
-  3.3 As a user, I want to see other users’ answers if I choose not to answer to the question, so that I could 
+  FR3.3: As a user, I want to see other users’ answers if I choose not to answer to the question, so that I could 
    get new knowledge and ideas.
 
 ### Preconditions
@@ -110,7 +110,7 @@ None
 ## UC-4 Questions appear on the screen one by one
 
 ### Related requirements
-4. As a user, I want the questions to appear on the screen one by one, so that I could concentrate on one question at a time
+FR4: As a user, I want the questions to appear on the screen one by one, so that I could concentrate on one question at a time
 
 ### Preconditions
 * User has opened the questions form
@@ -140,7 +140,7 @@ None
 ## UC-5 Questions can be shared on social media.
 
 ### Related requirements
-5. As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends
+FR5: As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends
 
 ### Preconditions
 * User is on questions form
@@ -172,7 +172,7 @@ None
 ## UC-8 Answers are censored using a "gray list"
 
 ### Related requirements
-8. As the client, I want all the answers to be censored using a "gray list" to avoid profanities. 
+FR8: As the client, I want all the answers to be censored using a "gray list" to avoid profanities. 
 
 ### Preconditions
 * User is on questions form
