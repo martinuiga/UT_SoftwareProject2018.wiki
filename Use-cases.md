@@ -49,10 +49,10 @@
 1. User clicks the "Answer again" button.
 
 ### Alternative scenario(s)
-* If the user changes his mind about answering the questions again, the user will close the question set.
+* If user changes his mind about answering the questions again, the user will close the question set.
 
 ### Postconditions
-* The user gets redirected to the welcome page of the quiestion set and can answer the questions again.
+* The user gets redirected to the welcome page of the question set and can answer the questions again.
 
 ### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
 * Image #8
@@ -64,13 +64,13 @@
 ### Related requirements
 * As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge
 
-   3.1 As a user, I want the previous answers of an open text question to be visible right away, so that I could 
+   ** As a user, I want the previous answers of an open text question to be visible right away, so that I could 
    get inspiration for my own answer.
 
-   3.2 As a user, I want the previous answers to a multiple choice or single choice question to appear after I 
+   ** As a user, I want the previous answers to a multiple choice or single choice question to appear after I 
    have given my own opinion, so that my answers wouldn’t be biased.
 
-   3.3 As a user, I want to see other users’ answers if I choose not to answer to the question, so that I could 
+   ** As a user, I want to see other users’ answers if I choose not to answer to the question, so that I could 
    get new knowledge and ideas.
 
 ### Preconditions
