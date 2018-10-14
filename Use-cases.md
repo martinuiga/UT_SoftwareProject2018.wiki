@@ -154,6 +154,7 @@ FR4: As a user, I want the questions to appear on the screen one by one, so that
 * [Implement Question component](https://github.com/martinuiga/UT_SoftwareProject2018/issues/25)
 * [Improve main layout of QuestionForm](https://github.com/martinuiga/UT_SoftwareProject2018/issues/27)
 * [Implement QuestionFrom to render correct components based on question type](https://github.com/martinuiga/UT_SoftwareProject2018/issues/29)
+* [Implement next question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/23)
 
 <br>
 
