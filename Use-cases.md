@@ -153,8 +153,11 @@ FR4: As a user, I want the questions to appear on the screen one by one, so that
 * [Data fetched from API needs to be structured into variable](https://github.com/martinuiga/UT_SoftwareProject2018/issues/32)
 * [Implement Question component](https://github.com/martinuiga/UT_SoftwareProject2018/issues/25)
 * [Improve main layout of QuestionForm](https://github.com/martinuiga/UT_SoftwareProject2018/issues/27)
-* [Implement QuestionFrom to render correct components based on question type](https://github.com/martinuiga/UT_SoftwareProject2018/issues/29)
+* [Implement QuestionForm to render correct components based on question type](https://github.com/martinuiga/UT_SoftwareProject2018/issues/29)
 * [Implement next question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/23)
+* [Create component for open text answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/11)
+* [Create component for multiple answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/12)
+* [Create component for single select answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/13)
 
 <br>
 
