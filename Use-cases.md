@@ -31,6 +31,7 @@ FR1: As a user, I want the possibility to skip questions, so that I would not ha
 
 ### Related issues:
 * [Implement skip question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/50)
+* [Ask for confirmation when skipping question without data being saved](https://github.com/martinuiga/UT_SoftwareProject2018/issues/40)
 
 <br>
 
@@ -112,7 +113,10 @@ None
 * Text answer: images #4, #5
 
 ### Related issues:
-*
+* [Show previous answers for single select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/44)
+* [Show previous answers for open text answer question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/43)
+* [Show previous answers for multiple select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/42)
+* [Load previous answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/19)
 
 <br>
 
@@ -184,7 +188,7 @@ FR5: As a user, I want to be able to share my answers on social media, so that I
 * Text answer: image #5
 
 ### Related issues:
-*
+* 
 
 <br>
 
