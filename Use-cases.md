@@ -161,11 +161,10 @@ FR4: As a user, I want the questions to appear on the screen one by one, so that
 
 <br>
 
-## UC-5/9 Questions can be shared on social media.
+## UC-5 Questions can be shared on social media.
 
 ### Related requirements
 FR5: As a user, I want to be able to share my answers on social media, so that I could discuss them with my friends
-FR9: As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project.
 
 ### Preconditions
 * User is on questions form
@@ -284,7 +283,6 @@ FR7: As the client, I want all given answers to be saved, so that I could analyz
 
 <br>
 
-
 ## UC-8 Answers are censored using a "gray list"
 
 ### Related requirements
@@ -325,3 +323,12 @@ FR8: As the client, I want all the answers to be censored using a "gray list" to
 
 ### Related issues:
 * [Open text box answer nees to be censored using the gray list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/54)
+
+<br>
+
+## UC-9 Questions can be shared on social media
+
+### Related requirements
+FR9: As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project.
+
+Further details same as in UC-5.
