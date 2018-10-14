@@ -27,7 +27,7 @@
 * [Implement next question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/23)
 
 ## List of problems/bugs detected and half implemented issues
-No bugs or problems have been yet detected. No issue has been left half implemented.
+No issue has been left half implemented. There is a problem with the herokuapp taking too long to load the webpage when entering it first time in the browser. Have to check whether this lack of speed has something to do with our application or it is the problem of the system itself and cannot be fixed from our side. [According issue](https://github.com/martinuiga/UT_SoftwareProject2018/issues/59)
 
 ## Bugs/problems fixed from previous iteration
 As there were no bugs or problems detected in previous iteration, then no related fixes have been done.
