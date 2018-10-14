@@ -196,7 +196,7 @@ FR9: As the client, I want the users to be able to share questions on social med
 
 <br>
 
-## UC-6 Questions can be changeable
+## UC-6 Questions can be added, edited and deleted.
 
 ### Related requirements
 FR6: As the client, I want to be able to modify the questions in the program, so that I could replace old questions with new ones.
