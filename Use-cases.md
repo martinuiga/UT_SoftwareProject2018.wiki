@@ -61,7 +61,7 @@ FR2: As a user, I want the possibility to fill the questions set multiple times,
 * Image #8
 
 ### Related issues:
-*
+* [Create final page of questions set](https://github.com/martinuiga/UT_SoftwareProject2018/issues/45)
 
 <br>
 
