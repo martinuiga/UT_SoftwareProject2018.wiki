@@ -13,6 +13,7 @@
 ## List of issues implemented
 * [Set up CI environment](https://github.com/martinuiga/UT_SoftwareProject2018/issues/3)
 * [Fetch data from WP api](https://github.com/martinuiga/UT_SoftwareProject2018/issues/2)
+* [Implement Question component](https://github.com/martinuiga/UT_SoftwareProject2018/issues/25)
 * [Create component for open text answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/11)
 * [Create component for multiple answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/12)
 * [Create separate component for single select answer](https://github.com/martinuiga/UT_SoftwareProject2018/issues/13)
