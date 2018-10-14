@@ -30,7 +30,7 @@ FR1: As a user, I want the possibility to skip questions, so that I would not ha
 * Text answer: images #4, #5
 
 ### Related issues:
-* 
+* [Implement skip question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/50)
 
 <br>
 
