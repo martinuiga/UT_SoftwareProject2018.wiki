@@ -245,9 +245,45 @@ FR6: As the client, I want to be able to modify the questions in the program, so
 * Questions addition/edit/delete: image #9
 
 ### Related issues:
-* [Question creation configuartion](https://github.com/martinuiga/UT_SoftwareProject2018/issues/7)
+* [Question creation configuration](https://github.com/martinuiga/UT_SoftwareProject2018/issues/7)
 
 <br>
+
+## UC-7 Answers can be saved
+
+### Related requirements
+FR7: As the client, I want all given answers to be saved, so that I could analyze them later on.
+
+***
+
+### Preconditions
+* User is logged in to the Wordpress admin panel.
+* User is under the database view.
+
+### Primary actor
+* User
+
+### Actor's goal
+* Save a .csv file with all the answers to the questions.
+
+### Main scenario
+1. User is at the database view and clicks 'Export'.
+2. User chooses filetype of '.csv'.
+
+### Alternative scenario(s)
+* If something goes wrong a error message will be displayed.
+
+### Postconditions
+* A '.csv' file of all the questions and answers will be saved to users device.
+
+### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
+* Saving answers: image #10
+
+### Related issues:
+* [Saving all the answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/55)
+
+<br>
+
 
 ## UC-8 Answers are censored using a "gray list"
 
