@@ -326,7 +326,7 @@ FR8: As the client, I want all the answers to be censored using a "gray list" to
 
 <br>
 
-## UC-9 Questions can be shared on social media
+## UC-9 Questions can be shared on social media (Note: not to be considered into 75% of the FR covered)
 
 ### Related requirements
 FR9: As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project.
