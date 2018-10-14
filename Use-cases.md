@@ -145,7 +145,11 @@ FR4: As a user, I want the questions to appear on the screen one by one, so that
 * Images #1, #2
 
 ### Related issues:
-*
+* [Fetch data from WP api](https://github.com/martinuiga/UT_SoftwareProject2018/issues/2)
+* [Data fetched from API needs to be structured into variable](https://github.com/martinuiga/UT_SoftwareProject2018/issues/32)
+* [Implement Question component](https://github.com/martinuiga/UT_SoftwareProject2018/issues/25)
+* [Improve main layout of QuestionForm](https://github.com/martinuiga/UT_SoftwareProject2018/issues/27)
+* [Implement QuestionFrom to render correct components based on question type](https://github.com/martinuiga/UT_SoftwareProject2018/issues/29)
 
 <br>
 
