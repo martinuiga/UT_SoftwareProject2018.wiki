@@ -2,7 +2,7 @@ Welcome to the UT_SoftwareProject2018 wiki!
 
 We are building an application for the 100th birthday of Estonia in order to make people more aware of the rich choice of words we have in estonian. Also the intention is to find even more matches for words that yet do not have it and therefore english words are used instead. Briefly, the application will let its users to express their opinion about language related questions and share their ideas on social media.
 
-### Application @ [https://e-terminoloogia.herokuapp.com/](https://e-terminoloogia.herokuapp.com/)
+### Application @ [http://e-terminoloogia.herokuapp.com/](https://e-terminoloogia.herokuapp.com/)
 
 ### CircleCI @ [https://circleci.com/gh/martinuiga/UT_SoftwareProject2018](https://circleci.com/gh/martinuiga/UT_SoftwareProject2018)
 
