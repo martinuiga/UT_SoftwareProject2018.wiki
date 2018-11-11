@@ -55,8 +55,8 @@ As there were no bugs or problems detected in previous iteration, then no relate
 * [Send answers to wp, implement 'save answer' button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/15)
 
 ## List of problems/bugs detected and half implemented issues
-* In case of a multiple select question, there isn't shown a confirmation window when user wants to skip question without saving answers.
-* In case of a short answer question, next question is shown already in the background if the confirmation window is shown when user wants to skip the question without saving answers.
+* In case of a multiple select question, there isn't shown a confirmation window when user wants to skip question without saving answers. [Issue #73](https://github.com/martinuiga/UT_SoftwareProject2018/issues/73)
+* In case of a short answer question, next question is shown already in the background if the confirmation window is shown when user wants to skip the question without saving answers. [Issue #74](https://github.com/martinuiga/UT_SoftwareProject2018/issues/74)
 
 ## Bugs/problems fixed from previous iteration
 There were no certain bugs to be fixed.
