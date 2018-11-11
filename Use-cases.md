@@ -322,11 +322,11 @@ FR8: As the client, I want all the answers to be censored using a "gray list" to
 * Images #6, #7
 
 ### Related issues:
-* [Open text box answer nees to be censored using the gray list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/54)
+* [Open text box answer needs to be censored using the gray list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/54)
 
 <br>
 
-## UC-9 Questions can be shared on social media (Note: not to be considered into 75% of the FR covered)
+## UC-9 Questions can be shared on social media
 
 ### Related requirements
 FR9: As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project.
