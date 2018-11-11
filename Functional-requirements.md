@@ -28,4 +28,3 @@
 7. As the client, I want all given answers to be saved, so that I could analyze them later on. ([UC-7](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-7-answers-can-be-saved))
 8. As the client, I want all the answers to be censored using a "gray list" to avoid profanities. ([UC-8](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-8-answers-are-censored-using-a-gray-list))
 9. As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project. ([UC-9](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Use-cases#uc-9-questions-can-be-shared-on-social-media))
-10. As the client, I also want to have a so-called portable version of the program, so that I could create a questionnaire with a specific theme and use it at certain events.
