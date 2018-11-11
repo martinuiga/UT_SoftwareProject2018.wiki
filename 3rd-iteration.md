@@ -18,3 +18,7 @@ All foreseen tasks have been noted in the repository's Issues.
 
 [4th iteration issues](https://github.com/martinuiga/UT_SoftwareProject2018/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22) - briefly: implement welcome and final page, work on the visual looks and safety of the application, integration to client's webpage, final testing
 
+**Release notes**
+
+[Link to Release notes](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Release-notes)
+
