@@ -36,7 +36,7 @@ There is a problem with the herokuapp taking too long to load the webpage when e
 As there were no bugs or problems detected in previous iteration, then no related fixes have been done.
 
 
-# 2nd iteration
+# 3rd iteration
 
 ## List of issues implemented
 * [Disable answer choices if skip button has been clicked](https://github.com/martinuiga/UT_SoftwareProject2018/issues/70)
