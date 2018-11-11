@@ -34,3 +34,30 @@ There is a problem with the herokuapp taking too long to load the webpage when e
 
 ## Bugs/problems fixed from previous iteration
 As there were no bugs or problems detected in previous iteration, then no related fixes have been done.
+
+
+# 2nd iteration
+
+## List of issues implemented
+* [Disable answer choices if skip button has been clicked](https://github.com/martinuiga/UT_SoftwareProject2018/issues/70)
+* [Change application to listen to client's WP to fetch questions](https://github.com/martinuiga/UT_SoftwareProject2018/issues/60)
+* [Herokuapp takes very long time to open ](https://github.com/martinuiga/UT_SoftwareProject2018/issues/59)
+* [Make automated tests](https://github.com/martinuiga/UT_SoftwareProject2018/issues/56) (X)
+* [Open text box answer needs to be censored using the gray list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/54)
+* [Implement skip questions button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/50)
+* [Show previous answers for single select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/44) (X)
+* [Show previous answers for open text answer question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/43)
+* [Show previous answers for multiple select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/42) (X)
+* [Ask for confirmation when skipping question with data not saved](https://github.com/martinuiga/UT_SoftwareProject2018/issues/40)
+* [Implement next question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/24)
+* [Implement share question on social media button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/21) (X)
+* [Load previous answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/19)
+* [Send answers to wp, implement 'save answer' button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/15)
+
+## List of problems/bugs detected and half implemented issues
+* In case of a multiple select question, there isn't shown a confirmation window when user wants to skip question without saving answers.
+* In case of a short answer question, next question is shown already in the background if the confirmation window is shown when user wants to skip the question without saving answers.
+
+## Bugs/problems fixed from previous iteration
+There were no certain bugs to be fixed.
+We analyzed the situation of Heroku app loading a bit too long when opening the app for the first time. Explanation under the issue: [Herokuapp takes very long time to open ](https://github.com/martinuiga/UT_SoftwareProject2018/issues/59)
