@@ -42,7 +42,7 @@ As there were no bugs or problems detected in previous iteration, then no relate
 * [Disable answer choices if skip button has been clicked](https://github.com/martinuiga/UT_SoftwareProject2018/issues/70)
 * [Change application to listen to client's WP to fetch questions](https://github.com/martinuiga/UT_SoftwareProject2018/issues/60)
 * [Herokuapp takes very long time to open ](https://github.com/martinuiga/UT_SoftwareProject2018/issues/59)
-* [Make automated tests](https://github.com/martinuiga/UT_SoftwareProject2018/issues/56) (X)
+* [Make automated tests](https://github.com/martinuiga/UT_SoftwareProject2018/issues/56)
 * [Open text box answer needs to be censored using the gray list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/54)
 * [Implement skip questions button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/50)
 * [Show previous answers for single select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/44)
@@ -50,7 +50,7 @@ As there were no bugs or problems detected in previous iteration, then no relate
 * [Show previous answers for multiple select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/42)
 * [Ask for confirmation when skipping question with data not saved](https://github.com/martinuiga/UT_SoftwareProject2018/issues/40)
 * [Implement next question button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/24)
-* [Implement share question on social media button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/21) (X)
+* [Implement share question on social media button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/21)
 * [Load previous answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/19)
 * [Send answers to wp, implement 'save answer' button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/15)
 
