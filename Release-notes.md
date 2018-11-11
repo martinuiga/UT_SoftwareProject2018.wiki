@@ -53,6 +53,7 @@ As there were no bugs or problems detected in previous iteration, then no relate
 * [Implement share question on social media button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/21)
 * [Load previous answers](https://github.com/martinuiga/UT_SoftwareProject2018/issues/19)
 * [Send answers to wp, implement 'save answer' button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/15)
+* [Export database data as CSV file](https://github.com/martinuiga/UT_SoftwareProject2018/issues/55)
 
 ## List of problems/bugs detected and half implemented issues
 * In case of a multiple select question, there isn't shown a confirmation window when user wants to skip question without saving answers. [Issue #73](https://github.com/martinuiga/UT_SoftwareProject2018/issues/73)
