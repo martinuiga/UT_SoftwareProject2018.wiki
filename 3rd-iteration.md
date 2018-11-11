@@ -1,6 +1,6 @@
 Deadline 12. november 2018
 
-# Application
+**Application**
 
 Application covers the functionality of all core use cases. Known bugs are listed in the release notes of 3rd iteration.
 
