@@ -42,7 +42,6 @@ As there were no bugs or problems detected in previous iteration, then no relate
 * [Disable answer choices if skip button has been clicked](https://github.com/martinuiga/UT_SoftwareProject2018/issues/70)
 * [Change application to listen to client's WP to fetch questions](https://github.com/martinuiga/UT_SoftwareProject2018/issues/60)
 * [Herokuapp takes very long time to open ](https://github.com/martinuiga/UT_SoftwareProject2018/issues/59)
-* [Make automated tests](https://github.com/martinuiga/UT_SoftwareProject2018/issues/56) (X)
 * [Open text box answer needs to be censored using the gray list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/54)
 * [Implement skip questions button](https://github.com/martinuiga/UT_SoftwareProject2018/issues/50)
 * [Show previous answers for single select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/44)
