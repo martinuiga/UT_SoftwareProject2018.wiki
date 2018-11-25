@@ -53,4 +53,11 @@ We don't know whether 'Saada' button does anything because no confirmation is sh
 [Also the text is kind of floating above the text field line.](https://imgur.com/a/tbYJ2ek)
 
 **UC-4: Open-source software notification**
-For testing was used appetize.io app and Nexus 9 with android 9.0. No notification about the software being open-source showed up. 
+For testing was used appetize.io app and Nexus 9 with android 9.0. No notification about the software being open-source showed up. Based on the project's wiki it is probably also not implemented.
+
+**UC-5: Searching for definition**
+
+**UC-6: Using interest calculator**
+
+**UC-7: Using menu on tablet**
+Assuming that it is supposed to be UC-7 not 5 as marked on their wiki page.
