@@ -12,7 +12,7 @@ Random commented code blocks appear in the middle of a class and there should be
 
 In quadratic_calculator_activity there are access specifiers missing for the variables. What are variables x1 and x2? They should be described. System.out.print's are left into the code.
 
-* Instead of concatenating strings they should use StringBuilder which is much more efficient.
+Instead of concatenating strings they should use StringBuilder which is much more efficient.
 
 Overall code is easy to read and follow. 
 
