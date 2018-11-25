@@ -49,3 +49,6 @@ _Using Nexus 5X, OS Oreo 8.1.0_
 I don't know whether 'Saada' button does anything because no confirmation is shown and I am not redirected back to the definition page.
 
 [Also the text is kind of floating above the text field line.](https://imgur.com/a/tbYJ2ek)
+
+**UC-4: Open-source software notification**
+For testing I used appetize.io app and Nexus 9 with android 9.0. No notification about the software being open-source showed up. 
