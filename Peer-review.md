@@ -39,6 +39,9 @@ I suggest adding units also behind 'summa' and 'periood' in 'intressi kalkulaato
 **UC-1: Solving a quadratic equation**
 Everything works as described. Calculator calculates correct values for the x-s if values are inserted and shows message 'Lahendid puuduvad' in case any of the input values is missing.
 
+**UC-2: Adding a definition to favourites
+It is a bit confusing where the defination should be placed that can be added to favourites. I searched for the heart button described but could not see it on any page I opened. Looking at the projects Issues I understand that this functionality is probably not yet implemented.
+
 **UC-3: Reporting a problem**
 
 _Using Nexus 5X, OS Oreo 8.1.0_
