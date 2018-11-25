@@ -61,3 +61,5 @@ For testing was used appetize.io app and Nexus 9 with android 9.0. No notificati
 
 **UC-7: Using menu on tablet**
 Assuming that it is supposed to be UC-7 not 5 as marked on their wiki page.
+
+This UC seems to be working but with some issues. When you search for "Skaala" and click to open it, it will open the "Plaanimõõt" sheet. If you try to open "plaanimõõt" from the search bar the application crashes or opens again a wrong sheet.
