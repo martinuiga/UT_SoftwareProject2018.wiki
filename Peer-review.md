@@ -2,6 +2,10 @@
 
 They have been used a mix of English and Estonian in variable names (e.g inputSumma). It is not a good practice and I suggest using only English for writing the code.
 
+I quite don't understand which classes they have fully written themselves as most of them have stackOverFlow link in comment at the top of the class. I assume that these are the 5 classes right under the math_app directory.
+
+Overall code is easy to read and follow. Classes and methods have been created and used based on good practices in Java.
+
 # Installation test
 
 **We were given these instructions:**
