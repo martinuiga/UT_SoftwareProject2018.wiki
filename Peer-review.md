@@ -4,7 +4,17 @@ They have been used a mix of English and Estonian in variable names (e.g inputSu
 
 I quite don't understand which classes they have fully written themselves as most of them have stackOverFlow link in comment at the top of the class. I assume that these are the 5 classes right under the math_app directory.
 
-Overall code is easy to read and follow. Classes and methods have been created and used based on good practices in Java.
+* Classes shouldn't contain _ in them, e.g Interest_Calculator.java -> InterestCalculator.java
+
+* In MainActivity.java the "KLASS*" seem to be constants so they should be final to avoid issues in the future.
+
+* Random commented code blocks appear in the middle of a class and there should be some logging done to avoid debugging issues in the future.
+
+* In quadratic_calculator_activity there are access specifiers missing for the variables. What are variables x1 and x2? They should be described. System.out.print's are left into the code.
+
+* Instead of concatenating strings they should use StringBuilder which is much more efficient.
+
+Overall code is easy to read and follow. 
 
 # Installation test
 
