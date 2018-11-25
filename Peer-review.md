@@ -1,6 +1,6 @@
 # Code review
 
-They have been used a mix of English and Estonian in variable names (e.g inputSumma). It is not a good practice and I suggest using only English for writing the code.
+They have used a mix of English and Estonian in variable names (e.g inputSumma). It is not a good practice and I suggest using only English for writing the code.
 
 I quite don't understand which classes they have fully written themselves as most of them have stackOverFlow link in comment at the top of the class. I assume that these are the 5 classes right under the math_app directory.
 
@@ -18,37 +18,39 @@ Overall code is easy to read and follow.
 
 # Installation test
 
-**We were given these instructions:**
+**We were given these instructions from their Wiki page Iteration 3:**
 * Application APK (app-release.apk) file is found in release source code (mathApp-iteration_3/app/release/app-release.apk).
-* Alternatively it can be downloaded from here.
+* Alternatively it can be downloaded from [here](https://files.fm/u/g4mzrva6).
 * Source code can be downloaded in mobile devices with RARLab application, which also gives access to APK file for execution.
 
-In addition, they wrote us that the apk file can be run in an Android phone. Since none of us don't have an Android phone, we had to look for other options how to run the application. With the help on Google, I downloaded Android Studio for Windows. The installation and setup took about 1 hour and I wish I had known it before I started the review.
+In addition, they wrote us that the apk file can be run in an Android phone. Since none of us don't have an Android phone, we had to look for other options how to run the application. With the help of Google, one member of us downloaded Android Studio for Windows. The installation and setup took about 1 hour and we wish we had known it before we started the review.
 
-Then I had to follow these instructions from the site I found when I googled how to run apk files.
+Then the member had to follow these instructions from the site found when googled how to run apk files.
 > Since there’s no Play Store, you need to do some file management. Take the APK you want to install (be it Google’s app package or something else) and drop the file into the tools folder in your SDK directory. Then use the command prompt while your AVD is running to enter (in that directory) adb install filename.apk. The app should be added to the app list of your virtual device.
 
-Team didn't gave us any instructions how to get the apk file running and the instructions from the site weren't quite clear aswell as I was struggling to find the correct directories.
+Team didn't gave us any instructions how to get the apk file running and the instructions from the site weren't quite clear aswell as the member was struggling to find the correct directories.
 
-Eventually got a lot of help from [here](https://stackoverflow.com/questions/17167636/how-to-install-an-apk-on-the-emulator-in-android-studio) and after that I got the application running on Android Studio.
+Eventually got a lot of help from [here](https://stackoverflow.com/questions/17167636/how-to-install-an-apk-on-the-emulator-in-android-studio) and after that got the application running on Android Studio.
+
+Alternatively, some of us used the page of appetize.io to test the application so we would not have to download any extra program to our computers.
 
 # Acceptance test
 
-I suggest adding units also behind 'summa' and 'periood' in 'intressi kalkulaator' because right now I don't understand whether to enter the period in months or years on in something else.
+We suggest adding units also behind 'summa' and 'periood' in 'intressi kalkulaator' because right now we don't understand whether to enter the period in months or years on in something else.
 
 **UC-1: Solving a quadratic equation**
 Everything works as described. Calculator calculates correct values for the x-s if values are inserted and shows message 'Lahendid puuduvad' in case any of the input values is missing.
 
 **UC-2: Adding a definition to favourites**
-It is a bit confusing where the definition should be placed that can be added to favourites. I searched for the heart button described but could not see it on any page I opened. Looking at the projects Issues I understand that this functionality is probably not yet implemented.
+It is a bit confusing where the definition should be placed that can be added to favourites. We searched for the heart button described but could not see it on any page we opened. Looking at the projects Issues we understand that this functionality is probably not yet implemented.
 
 **UC-3: Reporting a problem**
 
 _Using Nexus 5X, OS Oreo 8.1.0_
 
-I don't know whether 'Saada' button does anything because no confirmation is shown and I am not redirected back to the definition page.
+We don't know whether 'Saada' button does anything because no confirmation is shown and we are not redirected back to the definition page.
 
 [Also the text is kind of floating above the text field line.](https://imgur.com/a/tbYJ2ek)
 
 **UC-4: Open-source software notification**
-For testing I used appetize.io app and Nexus 9 with android 9.0. No notification about the software being open-source showed up. 
+For testing was used appetize.io app and Nexus 9 with android 9.0. No notification about the software being open-source showed up. 
