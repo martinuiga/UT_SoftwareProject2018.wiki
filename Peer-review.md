@@ -23,3 +23,6 @@ Team didn't gave us any instructions how to get the apk file running and the ins
 # Acceptance test
 
 I suggest adding units also behind 'summa' and 'periood' in 'intressi kalkulaator' because right now I don't understand whether to enter the period in months or years on in something else.
+
+**UC-1: Solving a quadratic equation**
+Everything works as described. Calculator calculates correct values for the x-s if values are inserted and shows message 'Lahendid puuduvad' in case any of the input values is missing.
