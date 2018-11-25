@@ -26,3 +26,11 @@ I suggest adding units also behind 'summa' and 'periood' in 'intressi kalkulaato
 
 **UC-1: Solving a quadratic equation**
 Everything works as described. Calculator calculates correct values for the x-s if values are inserted and shows message 'Lahendid puuduvad' in case any of the input values is missing.
+
+**UC-3: Reporting a problem**
+
+_Using Nexus 5X, OS Oreo 8.1.0_
+
+I don't know whether 'Saada' button does anything because no confirmation is shown and I am not redirected back to the definition page.
+
+[Also the text is kind of floating above the text field line.](https://imgur.com/a/tbYJ2ek)
