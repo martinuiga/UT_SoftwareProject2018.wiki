@@ -56,8 +56,11 @@ We don't know whether 'Saada' button does anything because no confirmation is sh
 For testing was used appetize.io app and Nexus 9 with android 9.0. No notification about the software being open-source showed up. Based on the project's wiki it is probably also not implemented.
 
 **UC-5: Searching for definition**
+The appetize.io app was used for testing. The use case was tested with Nexus-5 running Android 7.1. Everything worked as was described in the main scenario. When such a word was inserted into the search box, that didn't match any definitions, no results appeared underneath (as was expected) and when the search icon was clicked again, the search menu was closed and the user was once again on the main page. It might be good to notify the user, when the definition they were looking for doesn't exist on the app.
 
 **UC-6: Using interest calculator**
+The appetize.io app was used for testing. The use case was tested with Nexus-5 running Android 7.1. There seems to be a small error on their wiki page. Under the 4th step in the main scenario, the interest calculator is specified as "Ruutvõrrandite kalkulaator" rather than "Intressikalkulaator". 
+Both calculators exist in the app so "Intressikalkulaator" was opened for testing. Everything worked according to the main scenario. Both calculated values appeared on the screen as soon as all fields had been filled. When comparing the results to other interest calculators found online, the numbers seemed to be correct. However, it is unclear, what the unit of the period is. It might be a good idea to specify, whether the period should be given in months/weeks/years etc.
 
 **UC-7: Using menu on tablet**
 Assuming that it is supposed to be UC-7 not 5 as marked on their wiki page.
