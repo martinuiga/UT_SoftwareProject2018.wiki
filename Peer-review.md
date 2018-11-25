@@ -20,6 +20,8 @@ Then I had to follow these instructions from the site I found when I googled how
 
 Team didn't gave us any instructions how to get the apk file running and the instructions from the site weren't quite clear aswell as I was struggling to find the correct directories.
 
+Eventually got a lot of help from [here](https://stackoverflow.com/questions/17167636/how-to-install-an-apk-on-the-emulator-in-android-studio) and after that I got the application running on Android Studio.
+
 # Acceptance test
 
 I suggest adding units also behind 'summa' and 'periood' in 'intressi kalkulaator' because right now I don't understand whether to enter the period in months or years on in something else.
