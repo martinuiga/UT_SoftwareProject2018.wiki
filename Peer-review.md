@@ -1,5 +1,7 @@
 # Code review
 
+They have been used a mix of English and Estonian in variable names (e.g inputSumma). It is not a good practice and I suggest using only English for writing the code.
+
 # Installation test
 
 **We were given these instructions:**
