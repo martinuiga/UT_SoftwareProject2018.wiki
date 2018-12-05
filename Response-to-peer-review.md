@@ -1,9 +1,11 @@
-Comments and advices got from the team who peer reviewed our project are marked in lighter grey.
+Comments and advices got from the team who peer reviewed our project are marked in lighter grey sections. Answers will not be added to their comments that mark everything working as should. We will respond to the advices they gave or if there were any issues that occured.
 
 ## Comments
 > The UI looks rather dull. Recommend adding some colours to at least the buttons. Also a backround colour to questions. Answering can be skipped also by leaving the answer empty and clicking the answer button.
 
 The UI looks are rather dull because our application will not be used as a component on its own but it will be integrated into client's page. This means that as client's page looks simple and the usage of colors is small then our component should fit well into their page. That is why no colors will not be added and the looks will be kept simple.
+
+Leaving answer empty and having the possibility to 'save' it will be reviewed by us. We have made sure that the empty answer will not harm our database as it will not be saved but we will find a solution for front end handling it also.
 
 ## Code review
 > Code has very few comments, but is still easily understandable. Files are well structured.
@@ -30,6 +32,8 @@ As the wordpress side is run on client's wordpress then no access to it was not 
 > Tried to get to the "Answer again" button, but did not find it. Answered many questions multiple times as they kept repeating but that button did not show up.
 > Perhaps it is not enabled yet as it is said on postconditions that user gets redirected to the welcome page after clicking it, but the welcome page is not released yet.
 
+This functionality is considered as a minor one so it was not implemented with core use cases. It will be implemented by the end of iteration 4.
+
 **3.As a user, I want to see the answers that other people have given to the question, so that I could get more new ideas and knowledge. (UC-3)**
 
 > Answers were visible after doing the right steps. See below.
@@ -46,6 +50,8 @@ As the wordpress side is run on client's wordpress then no access to it was not 
 
 > Were on a multiple choice question and a single choice question. Skipped answering the question or left the answer empty and saw other users answers. All good. Not sure if an empty answer should go through though.
 
+This is answered already in the Comments section above.
+
 **4.As a user, I want the questions to appear on the screen one by one, so that I could concentrate on one question at a time. (UC-4)**
 
 > Answered multiple questions. The questions appeared on the screen one by one. All good.
@@ -58,6 +64,8 @@ As the wordpress side is run on client's wordpress then no access to it was not 
 
 > Tried a bad word, the censoring did not work although the word was in the "gray list". The answer just went through, there was no warning message or the availability to answer again as was written in the use case.
 
+This functionality was working fine but as we can see then some bug has occured. This has also been taken into implementation and will be fixed in upcoming days. The problem was in the method contains from Ramda.js library not always working as it should. Will be replaced with other functions.
+
 **9.As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project. (UC-9)**
 
 > Same answer as to requirement nr 5.
@@ -68,5 +76,8 @@ As the wordpress side is run on client's wordpress then no access to it was not 
 > 2. Ask for confirmation when skipping question with data not saved.
 > Were on a multiple question form and a single choice question. Added an answer and then pressed skip. Ask for > confirmation pop-up appeared. All good.
 > Were on a short text answer question. Added an answer and then pressed skip. Ask for confirmation pop-up appeared. Can confirm the bug issue #74. The next question appeared in the backround.
+
+This issue has also been fixed by now (05.12.2018)
+
 > 3.Continuous Integration
 > Is working as seen from here: https://circleci.com/gh/martinuiga/UT_SoftwareProject2018
