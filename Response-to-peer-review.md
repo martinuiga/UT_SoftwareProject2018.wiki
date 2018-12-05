@@ -73,6 +73,7 @@ This functionality was working fine but as we can see then some bug has occured.
 ## Release notes not covered by previous:
 > 1. Limit short text answer length
 > Text answer length is limited, it is also visible how long can it be. All good.
+
 > 2. Ask for confirmation when skipping question with data not saved.
 > Were on a multiple question form and a single choice question. Added an answer and then pressed skip. Ask for > confirmation pop-up appeared. All good.
 > Were on a short text answer question. Added an answer and then pressed skip. Ask for confirmation pop-up appeared. Can confirm the bug issue #74. The next question appeared in the backround.
