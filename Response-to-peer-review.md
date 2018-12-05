@@ -62,7 +62,7 @@ As the wordpress side is run on client's wordpress then no access to it was not 
 
 > Same answer as to requirement nr 5.
 
-> ## Release notes not covered by previous:
+## Release notes not covered by previous:
 > 1. Limit short text answer length
 > Text answer length is limited, it is also visible how long can it be. All good.
 > 2. Ask for confirmation when skipping question with data not saved.
