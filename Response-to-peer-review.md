@@ -64,7 +64,7 @@ This is answered already in the Comments section above.
 
 > Tried a bad word, the censoring did not work although the word was in the "gray list". The answer just went through, there was no warning message or the availability to answer again as was written in the use case.
 
-This functionality was working fine but as we can see then some bug has occured. This has also been taken into implementation and will be fixed in upcoming days. The problem was in the method contains from Ramda.js library not always working as it should. Will be replaced with other functions.
+This functionality was working fine but as we can see then some bug has occured. This has also been taken into implementation and will be fixed in upcoming days. The problem was in the function 'contains' from Ramda.js library not always working as it should. Will be replaced with other functions.
 
 **9.As the client, I want the users to be able to share questions on social media, so that more people would become aware of the project. (UC-9)**
 
