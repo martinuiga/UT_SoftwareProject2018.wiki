@@ -113,7 +113,7 @@
 
 ### Workflow:
 1. Answer of skip all questions
-2. On last page press button 'Vasta veelkord'
+2. On last page press button 'Uuesti vastama'
 
 ### Results:
 * First page with introductory text appears again
