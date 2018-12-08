@@ -11,18 +11,18 @@ FR1: As a user, I want the possibility to skip questions, so that I would not ha
 * User
 
 ### Actor's goal
-* Leave the current question unanswered and move on to the next one without losing the possibility to see previous answers and share the question on social media.
+* Leave the current question unanswered and move on to the next one without losing the possibility to see previous answers and share the question on facebook.
 
 ### Main scenario
 1. User reads the question
 2. User does not write an answer and presses Skip button
 
 ### Alternative scenario(s)
-* If user answers the question and presses Skip button then written answer will not be saved and user will be able to share the question on social media. In case of a multiple or single select answer, the user will also see the statistics for previous answers to that question.
+* If user answers the question and presses Skip button then written answer will not be saved and user will be able to share the question on facebook. In case of a multiple or single select answer, the user will also see the statistics for previous answers to that question.
 
 ### Postconditions
 * In case of a multiple select or single select answer, the user will be shown the statistics for previous answers to that question
-* The user will have the chance to share the question on social media
+* The user will have the chance to share the question on facebook
 * The user can move on to the next question
 
 ### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
@@ -174,7 +174,7 @@ FR5: As a user, I want to be able to share my answers on social media, so that I
 * User
 
 ### Actor's goal
-* Share a certain question on social media without his or her own answer.
+* Share a certain question on social media (facebook) without his or her own answer.
 
 ### Main scenario
 1. User clicks the share on social media button.
@@ -183,7 +183,7 @@ FR5: As a user, I want to be able to share my answers on social media, so that I
 * If the user does not want to share the question, he will click "Continue" and move on to the next question of finish answering the question set.
 
 ### Postconditions
-* The question has been shared on social media.
+* The question has been shared on social media (facebook).
 * The user can click "Continue" and move on to the next question.
 
 ### Corresponding [prototype](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Prototype) images
