@@ -178,6 +178,11 @@ FR5: As a user, I want to be able to share my answers on social media, so that I
 
 ### Main scenario
 1. User clicks the share on social media button.
+2. User has to sign in to facebook in order to share
+3. Facebook provides the possibility to share to own timeline, friends timeline, a group, an event or as a private message. Possible to add own custom message besides the sharable link.
+4. User confirms sharing by clicking on the send/share button.
+5. Pop-up window gets closed automatically
+6. User can continue answering/skipping questions
 
 ### Alternative scenario(s)
 * If the user does not want to share the question, he will click "Continue" and move on to the next question of finish answering the question set.
