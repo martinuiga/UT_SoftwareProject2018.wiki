@@ -12,8 +12,14 @@ Set up in CircleCI @https://circleci.com/gh/martinuiga/UT_SoftwareProject2018
 
 **Internal acceptance testing**
 
-[Internal acceptance testing](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Internal-acceptance-testing) visible under accordin Wiki page.
+[Internal acceptance testing](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Internal-acceptance-testing) visible under according Wiki page.
 
 **Release notes**
 
 [Link to Release notes](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Release-notes)
+
+**Peer Review**
+
+We [peer reviewed](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Peer-review) project 'Matemaatika minileksikon'.
+
+[Our response to peer review](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Response-to-peer-review) got from Muhu Liha tulundusühistu veebipood.
