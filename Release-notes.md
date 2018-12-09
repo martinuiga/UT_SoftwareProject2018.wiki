@@ -66,6 +66,24 @@ We analyzed the situation of Heroku app loading a bit too long when opening the 
 
 ## List of issues implemented
 
+* [Create descriptive welcome page for the questions set](https://github.com/martinuiga/UT_SoftwareProject2018/issues/39)
+* [Create final page of questions set](https://github.com/martinuiga/UT_SoftwareProject2018/issues/45)
+* [Previous answers should be shown after pressing 'Salvesta'](https://github.com/martinuiga/UT_SoftwareProject2018/issues/77)
+* [New question is shown in background when skipping short answer question without answer saved](https://github.com/martinuiga/UT_SoftwareProject2018/issues/74)
+* [Confirmation window doesn't show for multiple select question](https://github.com/martinuiga/UT_SoftwareProject2018/issues/73)
+* [Alter curse words into a static list](https://github.com/martinuiga/UT_SoftwareProject2018/issues/85)
+* [Fix showing warning when saving answer which includes inappropriate words](https://github.com/martinuiga/UT_SoftwareProject2018/issues/82)
+* [Improve censoring open text answer to handle punctuation marks and uppercase words](https://github.com/martinuiga/UT_SoftwareProject2018/issues/87)
+* [Change sharable link to client's page's link](https://github.com/martinuiga/UT_SoftwareProject2018/issues/80)
+* [Use client's wordpress database for saving answers and loading answers and questions](https://github.com/martinuiga/UT_SoftwareProject2018/issues/78)
+* [Client can download a csv file with database's information](https://github.com/martinuiga/UT_SoftwareProject2018/issues/55)
+* [Fix encoding issues](https://github.com/martinuiga/UT_SoftwareProject2018/issues/75)
+* [Safety: SQL statements shouldn't be insertable from text box](https://github.com/martinuiga/UT_SoftwareProject2018/issues/52)
+* [Internal acceptance testing](https://github.com/martinuiga/UT_SoftwareProject2018/issues/57)
+* [Non-functional requirements verification](https://github.com/martinuiga/UT_SoftwareProject2018/issues/58)
+
 ## List of problems/bugs detected and half implemented issues
 
+
 ## Bugs/problems fixed from previous iteration
+* 
