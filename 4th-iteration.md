@@ -16,7 +16,7 @@ Set up in CircleCI @https://circleci.com/gh/martinuiga/UT_SoftwareProject2018
 
 **Non-functional requirements verification**
 
-Visible under according wiki page.
+[Non-functional requirements verification](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Non-functional-requirements-verification) visible under according Wiki page.
 
 **Release notes**
 
