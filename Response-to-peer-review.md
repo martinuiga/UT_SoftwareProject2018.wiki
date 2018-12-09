@@ -1,3 +1,5 @@
+Response to peer review got from Muhu Liha tulundusühistu veebipood.
+
 Comments and advices got from the team who peer reviewed our project are marked in lighter grey sections. Answers will not be added to their comments that mark everything working as should. We will respond to the advices they gave or if there were any issues that occured.
 
 ## Comments
