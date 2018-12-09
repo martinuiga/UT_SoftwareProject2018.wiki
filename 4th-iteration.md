@@ -14,6 +14,10 @@ Set up in CircleCI @https://circleci.com/gh/martinuiga/UT_SoftwareProject2018
 
 [Internal acceptance testing](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Internal-acceptance-testing) visible under according Wiki page.
 
+**Non-functional requirements verification**
+
+Visible under according wiki page.
+
 **Release notes**
 
 [Link to Release notes](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Release-notes)
