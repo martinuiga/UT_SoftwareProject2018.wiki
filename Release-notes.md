@@ -61,3 +61,11 @@ As there were no bugs or problems detected in previous iteration, then no relate
 ## Bugs/problems fixed from previous iteration
 There were no certain bugs to be fixed.
 We analyzed the situation of Heroku app loading a bit too long when opening the app for the first time. Explanation under the issue: [Herokuapp takes very long time to open ](https://github.com/martinuiga/UT_SoftwareProject2018/issues/59)
+
+# 4th iteration
+
+## List of issues implemented
+
+## List of problems/bugs detected and half implemented issues
+
+## Bugs/problems fixed from previous iteration
