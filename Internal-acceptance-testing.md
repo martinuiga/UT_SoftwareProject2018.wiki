@@ -125,7 +125,7 @@
 ## Saving answers to csv file
 
 ### Workflow:
-1. User enters link 'http://blog.kmu.ee/wp-json/db-json/export' to address bar
+1. User enters link 'http://terminoloogia.ee/wp-json/db-json/export' to address bar
 
 ### Results:
 * Pop-up window appears on the screen where user can select a folder in the computer where to save the csv file.
