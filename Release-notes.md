@@ -86,4 +86,5 @@ We analyzed the situation of Heroku app loading a bit too long when opening the 
 
 
 ## Bugs/problems fixed from previous iteration
-* 
+* Fixed: In case of a multiple select question, there isn't shown a confirmation window when user wants to skip question without saving answers. [Issue #73](https://github.com/martinuiga/UT_SoftwareProject2018/issues/73)
+* Fixed: In case of a short answer question, next question is shown already in the background if the confirmation window is shown when user wants to skip the question without saving answers. [Issue #74](https://github.com/martinuiga/UT_SoftwareProject2018/issues/74)
