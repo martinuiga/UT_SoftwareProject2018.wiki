@@ -1,0 +1,19 @@
+Deadline 10. december 2018
+
+**Application**
+
+Application covers the functionality of all core use cases. Known bugs are listed in the release notes of 4th iteration.
+
+Application up and running on client's page @[http://terminoloogia.ee/terminirull/](http://terminoloogia.ee/terminirull/)
+
+**Continuous Integration (CI)**
+
+Set up in CircleCI @https://circleci.com/gh/martinuiga/UT_SoftwareProject2018
+
+**Internal acceptance testing**
+
+[Internal acceptance testing](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Internal-acceptance-testing) visible under accordin Wiki page.
+
+**Release notes**
+
+[Link to Release notes](https://github.com/martinuiga/UT_SoftwareProject2018/wiki/Release-notes)
