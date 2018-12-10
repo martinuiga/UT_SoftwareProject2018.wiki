@@ -83,7 +83,7 @@ We analyzed the situation of Heroku app loading a bit too long when opening the 
 * [Non-functional requirements verification](https://github.com/martinuiga/UT_SoftwareProject2018/issues/58)
 
 ## List of problems/bugs detected and half implemented issues
-* The button for sharing the application on facebook stopped working when the application was integrated into the client's wordpress page _(Uncaught (in promise) Error: Facebook is not initialized. Wait for isReady)_.
+* The button for sharing the application on facebook stopped working when the application was integrated into the client's wordpress page _(Uncaught (in promise) Error: Facebook is not initialized. Wait for isReady)_. [Issue #92](https://github.com/martinuiga/UT_SoftwareProject2018/issues/92)
 
 ## Bugs/problems fixed from previous iteration
 * Fixed: In case of a multiple select question, there isn't shown a confirmation window when user wants to skip question without saving answers. [Issue #73](https://github.com/martinuiga/UT_SoftwareProject2018/issues/73)
